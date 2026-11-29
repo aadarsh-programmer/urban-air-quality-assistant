@@ -2,7 +2,7 @@
 
 A context-aware assistant that answers one question: **should I go outside, and when?** You say who the advice is for, what you plan to do and for how long. It checks live air quality for any city and returns a decision (good to go, go with changes, skip it outdoors, stay in), concrete actions, and the cleanest time slot in the next 24 hours.
 
-**Live demo:** https://YOUR-USERNAME.github.io/urban-air-quality-assistant/
+**Live demo:** https://aadarsh-programmer.github.io/urban-air-quality-assistant/
 
 ## Chosen vertical
 > Set this line to the exact vertical name from the challenge portal.
