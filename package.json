@@ -1,0 +1,8 @@
+{
+  "name": "urban-air-quality-assistant",
+  "version": "1.0.0",
+  "description": "Context-aware urban air quality assistant",
+  "type": "module",
+  "scripts": { "test": "node --test tests/*.test.js", "start": "python3 -m http.server 8000" },
+  "license": "MIT"
+}

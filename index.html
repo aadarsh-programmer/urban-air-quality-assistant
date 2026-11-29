@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://geocoding-api.open-meteo.com https://air-quality-api.open-meteo.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Urban Air Quality Assistant</title>
+<meta name="description" content="Tell it who you are and what you plan to do. It checks live air quality and tells you whether to go, change plans, or stay in, and when the air is cleanest.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌫️</text></svg>">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Instrument+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#out">Skip to results</a>
+<div class="wrap">
+<header>
+  <h1>Urban Air Quality Assistant</h1>
+  <form id="f" role="search" aria-label="Find a city">
+    <label class="sr" for="q">City</label>
+    <input id="q" type="search" placeholder="Search a city, e.g. Chennai, Delhi, London" autocomplete="off" maxlength="80" required>
+    <button class="primary" type="submit">Check air</button>
+    <button type="button" id="geo">Use my location</button>
+  </form>
+  <div class="choices" id="choices" hidden></div>
+  <fieldset class="profile">
+    <legend>Your plan</legend>
+    <label>Who is this for?<select id="group"></select></label>
+    <label>What will you do?<select id="activity"></select></label>
+    <label>For how long?<select id="minutes"></select></label>
+  </fieldset>
+  <p id="status" role="status" aria-live="polite"></p>
+</header>
+
+<main id="out" hidden>
+  <div class="band" id="band">
+    <div class="num" id="aqi">–</div>
+    <div class="cat" id="cat"></div>
+    <div class="where" id="where"></div>
+  </div>
+
+  <section class="verdict" id="verdict" aria-labelledby="verdict-title">
+    <h2 id="verdict-title" tabindex="-1"></h2>
+    <p id="verdict-sum"></p>
+    <ul id="actions"></ul>
+    <p class="meta" id="profile-line"></p>
+  </section>
+
+  <section aria-labelledby="h-next">
+    <h2 id="h-next">Next 24 hours</h2>
+    <div class="best" id="best"></div>
+    <svg id="chart" viewBox="0 0 720 220" role="img" aria-label="Bar chart of hourly US AQI for the next 24 hours. A table with the same data follows."></svg>
+    <details>
+      <summary>Show the hourly data as a table</summary>
+      <table><thead><tr><th scope="col">Hour</th><th scope="col">AQI</th><th scope="col">Level</th></tr></thead><tbody id="tbody"></tbody></table>
+    </details>
+  </section>
+
+  <section aria-labelledby="h-pol">
+    <h2 id="h-pol">What’s in the air</h2>
+    <p class="meta">Each bar compares a pollutant with the WHO 2021 24-hour guideline. A full bar means the guideline is reached.</p>
+    <div class="pol" id="pol"></div>
+  </section>
+</main>
+
+<footer>
+  Data: <a href="https://open-meteo.com/en/docs/air-quality-api">Open-Meteo Air Quality API</a> (CAMS model, not a ground sensor) and Open-Meteo Geocoding. AQI uses the US EPA scale. General guidance only, not medical advice.
+</footer>
+</div>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
