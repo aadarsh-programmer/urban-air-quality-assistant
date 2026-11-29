@@ -5,8 +5,7 @@ A context-aware assistant that answers one question: **should I go outside, and 
 **Live demo:** https://aadarsh-programmer.github.io/urban-air-quality-assistant/
 
 ## Chosen vertical
-> Set this line to the exact vertical name from the challenge portal.
-
+**Vertical:** Urban Air Quality Assistant (Challenge 06)
 **Persona:** a city resident (commuter, parent, runner, older adult, or someone with asthma) who needs a quick, trustworthy decision about outdoor time in polluted air, not a table of numbers.
 
 ## Approach and logic
