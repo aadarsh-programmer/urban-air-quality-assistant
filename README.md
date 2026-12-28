@@ -6,7 +6,7 @@ A context-aware assistant that answers one question: **should I go outside, and 
 
   Demo <img width="1920" height="1080" alt="Screenshot (222)" src="https://github.com/user-attachments/assets/219f6999-3ed2-4ee8-b2a4-467b96f031e7" />
 
- ##AI USAGE I used ai for creating css 
+ ## AI USAGE I used ai for creating css 
  
 **Vertical:** Urban Air Quality Assistant (Challenge 06)
 
