@@ -14,6 +14,11 @@ A context-aware assistant that answers one question: **should I go outside, and 
 1
 Changing any profile field re-runs the decision instantly with no new network call.
 
+<img width="1920" height="1080" alt="Screenshot (222)" src="https://github.com/user-attachments/assets/29c6d3cb-dd25-41c2-97e9-6ae66b3362e0" />
+
+## Ai Usage 
+I used Ai for css and js local storage and used for debuging errors 
+
 ## How it works
 ```
 index.html      page structure, Content Security Policy
